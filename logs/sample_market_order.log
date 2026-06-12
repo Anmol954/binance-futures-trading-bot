@@ -1,0 +1,9 @@
+2026-06-12 09:15:04 | INFO     | trading_bot.bot.logging_config | Logging initialised – file=logs/trading_bot.log
+2026-06-12 09:15:04 | INFO     | trading_bot.bot.client         | BinanceFuturesClient initialised (testnet mode) – base_url=https://testnet.binancefuture.com
+2026-06-12 09:15:05 | INFO     | trading_bot.bot.client         | API connectivity test succeeded
+2026-06-12 09:15:05 | DEBUG    | trading_bot.bot.validators     | Validation passed: BUY MARKET BTCUSDT qty=0.001 price=None stopPrice=None tif=GTC
+2026-06-12 09:15:05 | DEBUG    | trading_bot.bot.client         | Fetching exchange info
+2026-06-12 09:15:05 | DEBUG    | trading_bot.bot.validators     | Quantity rounded to 0.001 (LOT_SIZE step=0.001)
+2026-06-12 09:15:06 | INFO     | trading_bot.bot.client         | Placing BUY MARKET order – symbol=BTCUSDT qty=0.001 price=None stopPrice=None
+2026-06-12 09:15:06 | INFO     | trading_bot.bot.client         | Order placed successfully – orderId=3849271641 status=FILLED
+2026-06-12 09:15:06 | INFO     | trading_bot.bot.orders         | Order placed – orderId=3849271641 status=FILLED executedQty=0.001 avgPrice=104250.5
